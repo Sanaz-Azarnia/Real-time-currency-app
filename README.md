@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <h1>💱 Real-Time Currency App </h1>
+  <p>
+    A modern and responsive real-time currency application built with Next.js, TypeScript, and Tailwind CSS. The app provides live currency information, an interactive     currency converter, and powerful currency comparison tools through dynamic charts.
+  </p>
+  
+</div>
 
-## Getting Started
+---
 
-First, run the development server:
+## ✨ Features
+
+## 🧭 Modern Navigation
+
+- Clean and responsive header
+- Modern custom logo
+- Easy-to-use navigation menu
+  
+## 💵 Currency Showcase
+
+- Display fiat currencies in a responsive Swiper carousel
+- Smooth and user-friendly browsing experience
+
+## 🔄 Currency Converter
+
+- Convert currencies in real time
+- Search currencies using an input field
+- Select currencies from dropdown menus
+- Swap button to instantly reverse selected currencies
+- Manual currency conversion with a calculate button to generate the result
+
+## 📊 Currency Comparison
+
+- Compare multiple currencies on an interactive chart
+- Add currencies dynamically for comparison
+- Analyze exchange rate trends over 7-day, 30-day, 90-day, and 1-year time ranges
+
+---
+
+## 🛠️ Technologies Used
+
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Recharts
+- Font Awesome
+- Swiper.js
+- Frankfurter API
+- API Functions
+
+---
+
+## 🚀 Installation
 
 ```bash
+git clone https://github.com/Sanaz-Azarnia/Real-time-currency-app.git
+
+cd Real-time-currency-app
+
+npm install
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+Open http://localhost:3000 in your browser.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📸 Screenshots
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+![First Screenshot](./screenshots/FirstScreenshot.png)
+![Second Screenshot](./screenshots/SecondScreenshot.png)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📂 Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+REALTIMECURRENCY/
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+├── app/
 
-## Deploy on Vercel
+│   ├── api/          
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+│   ├── page.tsx      
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+│   └── layout.tsx   
+
+├── components/       
+
+├── lib/              
+
+└── types/            
+```
+---
+
+## 👨‍💻 Author
+
+ Sanaz Azarnia
+
+---
+
+## 📄 License
+
+ This project is for educational and portfolio purposes.
